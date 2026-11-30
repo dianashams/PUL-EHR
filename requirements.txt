@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+# Comparator methods in run_simulations.py (PGlin, KM2, NTC-tauMI, SAR-EM) also need
+# PUBiasCalibration: https://github.com/TimoM99/PUBiasCalibration (add its src/ to PYTHONPATH)
