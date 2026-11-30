@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this method or its vignettes, please cite it as below."
+type: software
+title: "PUL-EHR: estimating under-recorded prevalence from electronic health records"
+abstract: >-
+  A positive-unlabelled learning method for estimating the latent prevalence of
+  conditions under-recorded in electronic health records, with vignettes on why
+  existing PU methods miss prevalence and on the pilot simulation study.
+authors:
+  - family-names: Shamsutdinova
+    given-names: Diana
+    affiliation: "King's College London"
+version: "0.1.0"
+date-released: "2026-11-30"
+repository-code: "https://github.com/dianashams/PUL-EHR"
+url: "https://github.com/dianashams/PUL-EHR"
+keywords:
+  - positive-unlabelled learning
+  - prevalence estimation
+  - electronic health records
+  - under-recording
+  - learning disability
+  - autism

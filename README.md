@@ -182,6 +182,24 @@ To reproduce the pilot grid (about 5–6 hours on 2 cores; rerunning resumes whe
 python run_pilot_rerun.py --stable --fixed-grid --out results/pilot_newmethod_fixedgrid.csv --jobs 2
 ```
 
+## How to cite
+
+Use GitHub's **Cite this repository** button (top right of the repository page), which reads [`CITATION.cff`](CITATION.cff). To cite a vignette:
+
+> Shamsutdinova, D. (2026). *PUL-EHR pilot study: method, assumptions and simulation results* (Vignette 02, version 0.1.0). PUL-EHR. https://github.com/dianashams/PUL-EHR/blob/main/vignettes/02_PUL-EHR_pilot_study.pdf
+
+> Shamsutdinova, D. (2026). *Why current PU methods miss prevalence* (Vignette 01, version 0.1.0). PUL-EHR. https://github.com/dianashams/PUL-EHR/blob/main/vignettes/01_why_current_PU_methods_miss_prevalence.pdf
+
+```bibtex
+@misc{shamsutdinova2026pulehr,
+  author       = {Shamsutdinova, Diana},
+  title        = {{PUL-EHR} pilot study: method, assumptions and simulation results},
+  howpublished = {Vignette 02, version 0.1.0, \url{https://github.com/dianashams/PUL-EHR}},
+  year         = {2026},
+  note         = {Accessed 30 November 2026}
+}
+```
+
 ## References
 
 - Bekker, J. & Davis, J. (2018). Estimating the class prior in positive and unlabeled data through decision tree induction. *AAAI*.
